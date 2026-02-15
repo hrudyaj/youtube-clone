@@ -5,14 +5,14 @@ This project focuses on recreating the **user interface and layout of YouTube**.
 
 ---
 
-## 📌 Project Overview
+## Project Overview
 
 This project is a static website that mimics the basic layout of YouTube, including a header, sidebar, and video grid.  
 It is built purely using HTML and CSS to understand layout design and styling techniques.
 
 ---
 
-## ✨ Features
+## Features
 
 - YouTube-style homepage layout
 - Header with logo, search bar, and action icons
